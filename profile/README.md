@@ -1,1 +1,1 @@
-Payments Made Simple
+Don’t just process. Orchestrate.
